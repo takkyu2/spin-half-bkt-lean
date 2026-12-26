@@ -1,0 +1,371 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Berezinskii–Kosterlitz–Thouless Transition and Distinct Static Superfluid Stiffnesses in the Two-Dimensional Spin-1/2 Quantum XY Model",
+    "description": "We formally prove a fixed-temperature Berezinskii–Kosterlitz–Thouless (BKT) transition and the strict separation of two distinct static superfluid stiffnesses (where the thermodynamic and long-wavelength limits fail to commute throughout the BKT phase) in the two-dimensional nearest-neighbor spin-1/2 quantum XY ferromagnet (equivalently, hard-core bosons at mean half filling) H = -J ∑_{⟨x,y⟩} (S_x^x S_y^x + S_x^y S_y^y) = -(J/2) ∑_{⟨x,y⟩} (S_x^+ S_y^- + S_x^- S_y^+) (J > 0) on square tori Λ_N = (ℤ/Nℤ)² of all integer periods N = n + 4 ≥ 4, in the full 2^{N²}-dimensional Gibbs trace without magnetization projection (where the mean on-site occupation is identically 1/2 at every site and every J, β > 0). Writing b = βJ > 0, G_N(x) = ⟨S_0^+ S_x^-⟩_{b,N} for the equal-time two-point function, Z_N(θ) for the partition function with total phase twist θ across one periodic seam normal to coordinate axis i, d_N = 1 - Z_N(π/2)/Z_N(0) for the quarter-twist partition deficit, U_N = βΥ_N = -∂_θ² log Z_N(θ)|_{θ=0} for the dimensionless helicity modulus, and F_N(q) for the sum of Peierls curvatures of the vertical-bond fields cos(qx)/N and sin(qx)/N (satisfying F_N(0) = U_N, 0 < d_N ≤ U_N ≤ b/2, and 0 ≤ F_N(q) ≤ b/2), we adapt the finite-volume and all-spin dichotomy infrastructure from quantum-bkt-lean (Zenodo 10.5281/zenodo.25569339) and establish all spin-1/2 microscopic, thermodynamic, low-temperature, and two-stiffness results from first principles. At every fixed b > 0, the full-plane correlation G(z) = lim_{N→∞} G_N(z mod N) exists across all integer periods (odd and even alike), obeys 0 < G_N(x) ≤ (1 + D(x))^{-η_b} and 0 < G(z) ≤ (1 + D(z))^{-η_b} with η_b = 1/[128(1 + b/2)] and vanishing condensate density N^{-2} ∑_x G_N(x) → 0, and has axial inverse correlation length lim_{k→∞} (-k^{-1} log G(k,0)) equal to the even-period twist mass μ(b) = sup_{N≥4 even} N^{-1} log(α/d_N) ≥ 0, where α ∈ (7/40, 9/50) is the unique root of [2(1 - α)² - 1]² = α(1 - α)². Positive mass μ(b) > 0 (Short b) gives exponential decay at every rate 0 < r < μ(b) for G_N, G, and U_N → 0 across all periods; zero mass μ(b) = 0 (Algebraic b) gives an inverse-linear lower bound c_b/(1 + D) for both G_N and G, uniform stiffness U_N > 91/1000 > 2/25 for every integer period N ≥ 4, and U_N ≥ d_N > 897/5000 > α for every even period. Every 0 < b ≤ 897/2500 lies in the exponential phase, and every b ≥ 2^{3502} lies in the algebraic phase, established via a fixed-temperature quarter-turn free-energy lower bound W_{L,M} ≥ (b/4)/10^{175} on aspect-bounded even-width rectangles using single-slice weak measurements, odd-observable strip propagation, and multiscale integer-charge repair, yielding finite transition endpoints 897/2500 < u ≤ v ≤ 2^{3502} without assuming temperature monotonicity. Moreover, for every fixed b > 0 and q ∈ (0, π), F_{N_j}(q_j) converges along arbitrary sequences N_j → ∞ and allowed momenta q_j → q (N_j q_j ∈ 2πℤ) to a common monotone limit F_∞(q), whose right limit T(b) = lim_{q↓0} F_∞(q) ∈ [0, b/2] exists. Throughout the entire zero-mass phase μ(b) = 0, T(b) strictly exceeds the even-period upper limit of U_N (0 < liminf_{N even} U_N ≤ limsup_{N even} U_N < T(b)), with a strictly positive finite-volume gap liminf_{N even} [F_N(2π/N) - U_N] > 0; throughout the entire massive phase μ(b) > 0, |F_N(q) - U_N| ≤ C_b q² uniformly over all N and allowed q, so every joint limit with q_j → 0 vanishes and T(b) > 0 holds if and only if μ(b) = 0. Finally, for every b ≥ 2^{3502} with c_0 = 1/(8 × 10^{175}) ≥ 2^{-620}, we prove liminf_{N even} (U_N/b) ≥ c_0, T(b)/b > c_0, liminf_{N→∞} U_N ≥ (log b)/5 across all periods (odd and even), and Z_N(π/2)/Z_N(0) ≤ exp(-2 c_0 b) for all sufficiently large even N. All twelve comparison targets in Half are proved in Lean 4.36.0 using only Lean's three standard axioms and are verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Berezinskii–Kosterlitz–Thouless Transitions in the Two-Dimensional Quantum XY and Bose–Hubbard Models",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "paper",
+      "relationship": "adapts",
+      "id": "https://doi.org/10.5281/zenodo.25569339",
+      "location": "Companion Lean 4 formalization quantum-bkt-lean (Zenodo 10.5281/zenodo.25569339, 2026)",
+      "note": "Companion formalization establishing the all-spin fixed-temperature dichotomy for the two-dimensional quantum XY model and fixed-interaction BKT transitions for large spin S ≥ 196 and soft-core Bose–Hubbard well centers ν ≥ 2^{15456}. Adapted from that library are the 137 QXY/ modules supplying the finite-volume double-cover, spatial transfer-matrix doubling, twist-mass criterion, power-law upper bound, and endpoint-extraction infrastructure (134 modules identical after three one-line comment cleanups, plus trimmed QXY/Model.lean, QXY/Endpoints.lean, and QXY/Transition.lean omitting large-spin and Bose–Hubbard components), as well as the Hermitian adaptation in Half/Tangent.lean. This submission adds all 433 Half/ modules, Challenge.lean, and Solution.lean proving from first principles at the extreme quantum limit S = 1/2 (hard-core bosons at half filling): (1) microscopic spin-1/2 / hard-core boson identities and Peierls-field thermal curvature bounds (Half.microscopic, Half.thermal_response); (2) full-plane thermodynamic convergence of G_N(z) across all integer periods, equality of the plane axial inverse correlation length with the even-period twist mass, sharpened finite-volume margins U_N > 91/1000 and d_{2k+4} > 897/5000, the high-temperature bound b ≤ 897/2500, and the inverse-linear lower bound c_b/(1 + D) on both tori and the plane (Half.mass_criterion, Half.plane_power_law, Half.phase_dichotomy, Half.high_temperature); (3) the fixed-temperature spin-1/2 low-temperature BKT phase for all b ≥ 2^{3502} and finite transition endpoints 897/2500 < u ≤ v ≤ 2^{3502} via single-slice weak measurements, odd-observable strip propagation, multiscale integer-charge cancellation, and half-angle cosine-mixture comparison yielding both even-period linear-in-b and all-period (log b)/5 stiffness lower bounds (Half.cold_ray, Half.bkt_endpoints, Half.quantitative_stiffness); and (4) existence and monotonicity of the ordered nonzero-momentum transverse response F_∞(q) and its right limit T(b) = lim_{q↓0} F_∞(q), strict separation limsup_{N even} U_N < T(b) with a uniform finite-size gap at q = 2π/N throughout the entire zero-mass phase μ(b) = 0, and a uniform quadratic momentum bound |F_N(q) - U_N| ≤ C_b q² forcing vanishing joint limits and T(b) = 0 throughout the entire massive phase μ(b) > 0 (Half.ordered_response, Half.stiffness_gap, Half.massive_response)."
+    },
+    {
+      "title": "Destruction of Long-Range Order in One-Dimensional and Two-Dimensional Systems Possessing a Continuous Symmetry Group. II. Quantum Systems",
+      "authors": [
+        {
+          "name": "V. L. Berezinskii"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "location": "Soviet Physics JETP 34, 610–616 (1972)",
+      "note": "Foundational physical theory of algebraic quasi-long-range order without spontaneous symmetry breaking in two-dimensional quantum systems with U(1) symmetry. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Ordering, metastability and phase transitions in two-dimensional systems",
+      "authors": [
+        {
+          "name": "J. M. Kosterlitz"
+        },
+        {
+          "name": "D. J. Thouless"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/0022-3719/6/7/010",
+      "location": "Journal of Physics C: Solid State Physics 6, 1181–1203 (1973)",
+      "note": "Foundational vortex-unbinding theory of the two-dimensional BKT transition. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Helicity Modulus, Superfluidity, and Scaling in Isotropic Systems",
+      "authors": [
+        {
+          "name": "Michael E. Fisher"
+        },
+        {
+          "name": "Michael N. Barber"
+        },
+        {
+          "name": "David Jasnow"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.8.1111",
+      "location": "Physical Review A 8, 1111–1124 (1973)",
+      "note": "Definition of the helicity modulus via boundary phase twists. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Kosterlitz–Thouless Transition in Two-Dimensional Abelian Spin Systems and the Coulomb Gas",
+      "authors": [
+        {
+          "name": "Jürg Fröhlich"
+        },
+        {
+          "name": "Thomas Spencer"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01208273",
+      "location": "Communications in Mathematical Physics 81, 527–602 (1981)",
+      "note": "Landmark proof of the BKT transition in the classical planar XY model. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Two Definitions of Superfluid Density",
+      "authors": [
+        {
+          "name": "Nikolai V. Prokof’ev"
+        },
+        {
+          "name": "Boris V. Svistunov"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.61.11282",
+      "location": "Physical Review B 61, 11282–11284 (2000); arXiv:cond-mat/9907203, Eqs. (1), (2), and (16)",
+      "note": "Full text consulted. Physical discussion comparing equilibrium twist response and long-wavelength superfluid stiffness. Here both observables are static derivatives of the microscopic lattice partition function with explicit limiting orders; no continuum effective action or dynamical identification is assumed."
+    },
+    {
+      "title": "Correlation Inequalities for the Quantum XY Model",
+      "authors": [
+        {
+          "name": "Costanza Benassi"
+        },
+        {
+          "name": "Benjamin Lees"
+        },
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s10955-016-1580-2",
+      "location": "Journal of Statistical Physics 164, 1157–1166 (2016); arXiv:1510.03215, Theorems 1 and 3",
+      "note": "Full text consulted. Background on correlation sign inequalities for the spin-1/2 quantum XY model. All finite-temperature positivity, double-cover, and Lebowitz-type inequalities used here are proved directly in Lean."
+    },
+    {
+      "title": "Decay of Correlations in 2D Quantum Systems with Continuous Symmetry",
+      "authors": [
+        {
+          "name": "Costanza Benassi"
+        },
+        {
+          "name": "Jürg Fröhlich"
+        },
+        {
+          "name": "Daniel Ueltschi"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00023-017-0571-4",
+      "location": "Annales Henri Poincaré 18, 2831–2847 (2017); arXiv:1612.02478, Theorem 6.1 and Section 7",
+      "note": "Full text consulted. Background on complex-rotation power-law upper bounds in two-dimensional continuous-symmetry quantum models. All constants and bounds here are proved directly in Lean."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/quantum-bkt-lean/tree/df28ba81f88ecdfb5dec920e24060fa5fd73487a",
+      "relationship": "adapts",
+      "note": "Upstream Apache-2.0 companion formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25569339) of the all-spin quantum XY dichotomy and large-spin / soft-core BKT transitions. The 137 QXY/ modules in this repository reproduce the relevant all-spin finite-volume, mass-criterion, power-law, and endpoint infrastructure at spin index m = 0 (with directed hopping coefficient J/2); 134 modules match the upstream library, QXY/Model.lean, QXY/Endpoints.lean, and QXY/Transition.lean are trimmed to omit large-spin and Bose–Hubbard code, Half/Tangent.lean adapts upstream QXY/HeatPair.lean to complex Hermitian matrices, and scripts/{Interface.lean,check.py,verify.sh,compare.sh} are adapted from the upstream harness. All 433 Half/ modules proving the spin-1/2 BKT transition, full-plane limit, quantitative stiffness bounds, and strict stiffness separation are new."
+    },
+    {
+      "id": "https://github.com/takkyu2/square-xxz-lean/tree/6aba3acc6e205d384d44f62d09d2c8766e296099",
+      "relationship": "other",
+      "note": "Companion Apache-2.0 formalization of ground-state phases of the 2D spin-1/2 XXZ model; QXY/ProductLimit.lean descends (via quantum-bkt-lean) from the finite-dimensional Lie product limit in XXZ/Gate.lean there."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B20",
+      "82B26",
+      "82B10"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the microscopic 2D spin-1/2 quantum XY model, the fixed-temperature BKT transition, full-plane correlation limit, quantitative stiffness bounds, and strict static stiffness separation targets, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All twelve comparison targets listed in comparator.json (in Solution.lean) and their complete 571-module proof dependency closure (Solution.lean, 137 QXY/ modules, and 433 Half/ modules) are proved, with no proof module importing Challenge.lean. Challenge.lean declares twelve private statement-only axioms Goal.* passed directly to twelve public theorems of matching types; these private declarations are absent from Solution.lean and excluded from permitted_axioms.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Half.microscopic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.thermal_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.mass_criterion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.plane_power_law",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.phase_dichotomy",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.high_temperature",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.cold_ray",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.bkt_endpoints",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.ordered_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.stiffness_gap",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.quantitative_stiffness",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Half.massive_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Square-torus periods are parameterized by side n = n + 4 ≥ 4 (covering all integer periods N ≥ 4), so n = 2*k covers all even periods N = 2k + 4 ≥ 4. The spin-1/2 state space State 0 n = Site n → Fin 2 has cardinality 2^{(n+4)²}, representing the full Gibbs trace over all particle-number / magnetization sectors without projecting onto a fixed particle number; Half.microscopic explicitly proves that the on-site occupation expectation equals 1/2 at every site and every J, β > 0, and that H 0 n (J/2) equals the physical spin-1/2 XY Hamiltonian xy n J = -J ∑_{⟨x,y⟩} (S_x^x S_y^x + S_x^y S_y^y). Although twistedZ and probeZ project via Complex.re and U, stiff, and curvature use Lean's totalized deriv, Half.thermal_response explicitly proves Hermiticity of twistedH and peierls, strict positivity and vanishing imaginary part of the twisted traces (equality with the full complex matrix-exponential trace), and genuine HasDerivAt first and second derivatives at 0. Likewise, although alpha, μ, plane, planeF, and transverseLimit use Mathlib's totalized sInf, sSup, and limUnder, Half.mass_criterion proves existence and uniqueness of alpha and boundedness above of boxRate, Half.plane_power_law proves Tendsto to plane b z for all z ∈ ℤ², and Half.ordered_response proves Tendsto to planeF b q (for all q ∈ (0, π) along arbitrary sequences of allowed momenta q_j → q with N_j → ∞) and to transverseLimit b as q ↓ 0. Similarly, the Filter.liminf and Filter.limsup expressions in Half.Spec.Split and Half.Spec.Quantitative apply to sequences uniformly bounded in (0, b/2] by Half.thermal_response and Half.Algebraic, avoiding degenerate totalization. In Half.Spec.Split, the upper limit of stiff b (2*j) i and the minimum-mode gap F b (2*j) (first (2*j)) - stiff b (2*j) i are taken along even periods (no claim is made that stiff b n i converges as n → ∞ in the algebraic phase); in Half.Spec.Quantitative, the linear-in-b lower bound liminf (stiff / b) ≥ c_0 and quarter-twist decay apply along even periods while liminf stiff ≥ (log b)/5 holds across all integer periods (odd and even alike). In Half.Spec.Ordered and Half.massive_response, momentum quantization allowed n q requires q * side n ∈ 2πℤ, while Half.thermal_response proves 0 ≤ F b n q ≤ b/2 for all real q. Temperature is always fixed before taking the volume limit, and for transverseLimit the volume limit at fixed q ∈ (0, π) precedes q ↓ 0. In Half.bkt_endpoints, 897/2500 < u ≤ v ≤ 2^{3502} are finite transition endpoints without claiming u = v, temperature monotonicity, or absence of re-entry on (u, v). All numerical thresholds (897/2500, 2^{3502}, c_0 = 1/(8 × 10^{175}), η_b, 91/1000, 897/5000) are sufficient bounds rather than estimates of critical values, universal jumps (2/π), or critical exponents (1/4). No claim is made about dynamical superfluid density, continuum effective actions, or canonical fixed-particle-number ensembles. Exact finite-volume rational Taylor checks in scripts/series.py are independent convention checks lying outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a Linux x86-64 host via scripts/verify.sh (a single clean build of Challenge plus Solution and its 570 imported QXY/ and Half/ modules—572 buildable modules total—with full local declaration, axiom, exact rational series, and interface audits), scripts/compare.sh (Lake Comparator inside bubblewrap with both Lean's default kernel and con-ron --jobs=2 --verified), and PalomarSubmission static validation. Subsequent standalone packaging edited only four one-line module-header comments (QXY/ProductLimit.lean, QXY/Far.lean, QXY/FourPoint.lean, Half/Tangent.lean), leaving 100% of non-comment Lean code byte-for-byte identical to the verified build, and updated release metadata and English documentation. These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Half.microscopic",
+      "Half.thermal_response",
+      "Half.mass_criterion",
+      "Half.plane_power_law",
+      "Half.phase_dichotomy",
+      "Half.high_temperature",
+      "Half.cold_ray",
+      "Half.bkt_endpoints",
+      "Half.ordered_response",
+      "Half.stiffness_gap",
+      "Half.quantitative_stiffness",
+      "Half.massive_response"
+    ]
+  }
+}

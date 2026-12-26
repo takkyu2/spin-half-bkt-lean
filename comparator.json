@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Half.microscopic",
+    "Half.thermal_response",
+    "Half.mass_criterion",
+    "Half.plane_power_law",
+    "Half.phase_dichotomy",
+    "Half.high_temperature",
+    "Half.cold_ray",
+    "Half.bkt_endpoints",
+    "Half.ordered_response",
+    "Half.stiffness_gap",
+    "Half.quantitative_stiffness",
+    "Half.massive_response"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

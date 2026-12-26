@@ -1,0 +1,18 @@
+/opt/palomar/bin/bwrap
+bubblewrap 0.12.0
+leanprover/lean4:v4.36.0 checker release v4.37.0-rc2 sha256 ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+External kernel /opt/palomar/bin/con-ron --jobs=2 --verified
+Builtin kernel Lean default
+Resolving dependencies
+Building Challenge
+Build completed successfully (5086 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Half.microscopic, Half.thermal_response, Half.mass_criterion, Half.plane_power_law, Half.phase_dichotomy, Half.high_temperature, Half.cold_ray, Half.bkt_endpoints, Half.ordered_response, Half.stiffness_gap, Half.quantitative_stiffness, Half.massive_response, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (8158 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Half.microscopic, Half.thermal_response, Half.mass_criterion, Half.plane_power_law, Half.phase_dichotomy, Half.high_temperature, Half.cold_ray, Half.bkt_endpoints, Half.ordered_response, Half.stiffness_gap, Half.quantitative_stiffness, Half.massive_response, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 60116 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

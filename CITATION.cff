@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "Berezinskii–Kosterlitz–Thouless Transition and Distinct Static Superfluid Stiffnesses in the Two-Dimensional Spin-1/2 Quantum XY Model (Lean 4 Formalization)"
+type: software
+authors:
+  - family-names: Misaki
+    given-names: Kou
+    affiliation: "Sakana AI"
+    orcid: "https://orcid.org/0009-0002-7439-7066"
+repository-code: "https://github.com/takkyu2/spin-half-bkt-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - quantum XY model
+  - hard-core bosons
+  - spin-1/2
+  - Berezinskii-Kosterlitz-Thouless transition
+  - superfluid stiffness
+  - helicity modulus
+  - transverse current response
+  - two-dimensional quantum lattice systems

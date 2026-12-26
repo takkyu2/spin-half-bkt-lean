@@ -1,0 +1,33 @@
+{
+  "command": "scripts/compare.sh",
+  "start_utc": "2026-12-26T14:36:51+00:00",
+  "exit_code": 0,
+  "end_utc": "2026-12-26T14:39:35+00:00",
+  "wall_sec": 163.956,
+  "user_sec": 15.354,
+  "system_sec": 0.503,
+  "maxrss_kib": 954792,
+  "samples": 110,
+  "peak_tree_rss_kib": 4263328,
+  "peak_tree_pss_kib": 4170419,
+  "full_pss_samples": 110,
+  "max_processes": {
+    "lean": 0,
+    "leanchecker": 1,
+    "con-ron": 1
+  },
+  "leanchecker": {
+    "before_sec": 57.903,
+    "after_sec": 163.956,
+    "samples": 70,
+    "window_sec": 106.053,
+    "peak_rss_kib": 842076
+  },
+  "con-ron": {
+    "before_sec": 42.856,
+    "after_sec": 59.408,
+    "samples": 10,
+    "window_sec": 16.552,
+    "peak_rss_kib": 476548
+  }
+}
